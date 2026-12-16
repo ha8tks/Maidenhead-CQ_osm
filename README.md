@@ -4,7 +4,6 @@
 
 Which CQ zone (or zones) does a 6-character Maidenhead locator square belong to?
 This repository answers that for every cell of the world (land and sea), for the 40 CQ (WAZ) zones, from the CQ WAZ zone list: a zone border on land follows the OpenStreetMap border of the country / state / province / Russian oblast; straight lines only where the list draws one (102°W in Canada, 50°N in Québec) and at sea.
-Map of the zones: <https://www.ha8tks.hu/terkep/zonak4.html>.
 
 | File | What it is |
 |---|---|
