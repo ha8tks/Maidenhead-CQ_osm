@@ -13,6 +13,7 @@ This repository answers that for every cell of the world (land and sea), for the
 | `php/lookup.php` | demo page / JSON service over the reader |
 | `python/cq_osm.py` | reader for `cq_osm.bin` (Python 3, no dependencies) |
 | `js/qra6rle.js` | reader for the browser / Node.js |
+| `python/qra_dat.py`, `php/QraDat.php`, `js/qradat.js` | readers for the `.dat` file (Python, PHP, JavaScript) |
 | `demo/index.html` | demo page (HTML + JavaScript, no server code) |
 
 Numbers: 40 zones, all 18,662,400 cells of the world, 18,711,399 cell–zone memberships,
