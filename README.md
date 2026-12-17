@@ -44,6 +44,29 @@ q.lookup('JN97KM');   // [15]
 2-character fields (`JN`) and 4-character squares (`JN97`) work too: the answer is every code the field or square
 overlaps. 8- and 10-character locators: the first 6 characters count.
 
+### Reading the .dat file instead
+
+The same answers come from the text file `data/cq_osm.dat` (readers: `python/qra_dat.py`, `php/QraDat.php`,
+`js/qradat.js`, identical in every repository). The file is read once (0.1–0.2 s) into rectangles of cells;
+a lookup then takes a few microseconds. The `.bin` readers are faster to open and need less memory.
+
+```python
+from qra_dat import QraDat
+q = QraDat('data/cq_osm.dat')
+q.lookup('JN97KM')   # [15]
+```
+
+```php
+require 'php/QraDat.php';
+$q = new QraDat('data/cq_osm.dat');
+$q->lookup('JN97KM');
+```
+
+```js
+const q = await QraDat.load('data/cq_osm.dat');
+q.lookup('JN97KM');
+```
+
 ## How the lists were made
 
 1. **Zones**: the 40 CQ (WAZ) zones, from the CQ WAZ zone list: a zone border on land follows the OpenStreetMap border of the country / state / province / Russian oblast; straight lines only where the list draws one (102°W in Canada, 50°N in Québec) and at sea. Islands far from their country (≥ ~100 km) are in the zone of their own
